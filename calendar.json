@@ -267,14 +267,22 @@
     },
     {
       "date": "2026-11-30",
+      "kind": "coverage_check",
+      "line": "Home",
+      "title": "Winter roof risk around here? It's rain, not ice",
+      "style": "photo",
+      "image_url": "https://raw.githubusercontent.com/lamensinsurance/social-images/main/images/2026-11-30-rain-gutter-photo.jpg",
+      "caption": "Around here, winter roof trouble usually isn't ice. It's rain, and a lot of it. 🌧️\n\nWhen gutters and downspouts clog with fir needles and leaves, water can back up under shingles, spill down siding, or pool near the foundation. Over a long, soggy Pacific Northwest winter, that adds up.\n\nHow a home policy may look at it:\n• Sudden damage, like a storm-blown branch puncturing the roof, is often covered, depending on your policy\n• Slow leaks, wear and tear, or damage from skipped maintenance usually aren't\n• Flooding from rising water typically needs separate flood coverage\n\nCleaning gutters, checking for missing shingles and making sure downspouts drain away from the house are easy wins before the next atmospheric river.\n\nQuestions about how your policy handles winter water damage? Call (425) 419-0099 or email cody@lamensinsurance.com.\n\nCoverage varies by policy, state and eligibility.\n\n#insurance #insuranceeducation #LamensTerms #WashingtonInsurance #LamensInsurance #HomeInsurance #PNWWinter"
+    },
+    {
+      "date": "2026-11-30",
       "kind": "heygen",
       "video_number": 7,
       "theme": "Auto",
       "title": "The Auto Coverage Gaps People Miss",
       "runtime": "~58 seconds",
       "script": "Last time, we covered how your driving habits can factor in. Today, let's wrap up our auto series with the gaps people miss most. First, rental reimbursement. If your car is in the shop after a covered claim, a rental may not be included unless you added it. Second, roadside assistance, which is usually optional too. Third, a newer car that's financed or leased. If it's totaled, the payout is generally based on the car's value, which can be less than what you still owe. Gap coverage can help with that difference. And fourth, limits that haven't changed in years, even though your life has. Here's your self-check. Do you know which of these are on your policy right now? Next time, I'm handing things off to Kendra, who's starting our home series with replacement cost versus actual cash value. Insurance in Laymens terms.",
-      "caption": "Rental cars, roadside help, gap coverage and old limits: here are the auto coverage gaps people miss most.\n\n#insurance #insuranceeducation #LamensTerms #WashingtonInsurance #LamensInsurance #AutoInsurance #CoverageGaps",
-      "host": "Kyle"
+      "caption": "Rental cars, roadside help, gap coverage and old limits: here are the auto coverage gaps people miss most.\n\n#insurance #insuranceeducation #LamensTerms #WashingtonInsurance #LamensInsurance #AutoInsurance #CoverageGaps"
     },
     {
       "date": "2026-12-01",
@@ -311,8 +319,7 @@
       "title": "Replacement Cost vs. Actual Cash Value",
       "runtime": "~58 seconds",
       "script": "Hi, I'm Kendra. Kyle walked you through your car, and now I'm here for your home. We're switching to home insurance, starting with two phrases that can change a claim check: replacement cost and actual cash value. Picture a kitchen fire that ruins a ten-year-old refrigerator. With actual cash value, the payment usually reflects what that fridge was worth after ten years of wear, which might not be much. With replacement cost, the payment is generally based on what it costs to buy a comparable new one today. The same idea can apply to your roof, your furniture and even your home itself, depending on your policy. Here's your self-check. Does your policy say replacement cost or actual cash value, and do you know which parts each applies to? Next time, we'll look at dwelling versus personal property coverage. Insurance in Laymens terms.",
-      "caption": "Two phrases on your home policy can change what a claim pays. Here's replacement cost vs. actual cash value.\n\n#insurance #insuranceeducation #LamensTerms #WashingtonInsurance #LamensInsurance #HomeInsurance #ReplacementCost",
-      "host": "Kendra"
+      "caption": "Two phrases on your home policy can change what a claim pays. Here's replacement cost vs. actual cash value.\n\n#insurance #insuranceeducation #LamensTerms #WashingtonInsurance #LamensInsurance #HomeInsurance #ReplacementCost"
     },
     {
       "date": "2026-12-04",
